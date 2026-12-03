@@ -1,2 +1,1 @@
-# cloud-app-development-exam
-Repository for a Cloud App Development in class exam
+## Cloud App Development - Lab-Based Exam.
